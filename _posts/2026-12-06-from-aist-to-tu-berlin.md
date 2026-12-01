@@ -20,7 +20,7 @@ I am writing this blog post at the invitation of Kataoka-san (<a href="https://h
 
 Through this post, I would like to share how I decided to pursue a long-term research visit, the steps I followed, the challenges I encountered along the way, and my first impressions of the research environment here in Germany.
 
-I hope that sharing these experiences will be useful to researchers working at AIST and other research institutions in Japan, particularly those who are considering conducting research abroad but are unsure where or how to begin.
+I hope that sharing these experiences will be useful to researchers working at AIST and other research institutions in Japan, particularly those who are considering conducting research abroad but are not sure where or how to begin.
 
 **Contents**
 
@@ -46,6 +46,8 @@ My host is Prof. Begüm Demir, who leads the Remote Sensing Image Analysis (RSiM
 
 BIFOLD was established in 2019 through the merger of two German national AI competence centers and is based at TU Berlin. It brings together researchers working on machine learning, data science, and their applications across different scientific fields. Within this environment, RSiM focuses on developing advanced machine learning methods for remote sensing and Earth observation.
 
+I first became familiar with Prof. Demir and the RSiM group through their BigEarthNet dataset. When we started working on foundation models for SAR data, we came across BigEarthNet, which was already one of the largest and most widely used benchmark datasets in remote sensing. We then published one journal paper and one conference paper based on this dataset. Through this work, I became more familiar with the group's research, which eventually led me to contact Prof. Demir about a possible research visit.
+
 {% include figure.html path="assets/img/blog/from-aist-to-tu-berlin/photo_2.jpg" class="img-fluid rounded w-100" zoomable=true %}
 
 ## 2. How I decided to conduct research abroad {#decision}
@@ -66,13 +68,13 @@ At that point, two major questions remained: how to secure funding and how to of
 
 I started exploring different funding opportunities while consulting my current team leader, Kouyama-san, and my former team leader, Nakamura-san.
 
-One funding opportunity I considered was the JSPS Overseas Research Fellowship. This is an attractive option for early-career researchers who wish to conduct research abroad for up to two years. However, I was no longer eligible because of the number of years that had passed since obtaining my PhD.
+One funding opportunity I considered was the JSPS Overseas Research Fellowship. This is an attractive option for early-career researchers who wish to conduct research abroad for up to two years. But, I was no longer eligible because of the number of years that had passed since obtaining my PhD.
 
 Around that time, Kouyama-san informed me about an international research project proposal that Kataoka-san was preparing for the JST ASPIRE program.
 
 I already knew Kataoka-san through our foundation model research activities at AIST. He kindly included me in the project proposal, which was subsequently accepted. This became an important step toward making my research visit possible.
 
-My research stay is now mainly supported through the ADAPT project and JST ASPIRE, both led by Kataoka-san. I also have a KAKENHI Grant-in-Aid for Scientific Research (C), which supports my research on 3D understanding.
+My research stay is now mainly supported through the Gamma project (internal) and JST ASPIRE, both led by Kataoka-san. I also have a KAKENHI Grant-in-Aid for Scientific Research (C), which supports my research on 3D understanding.
 
 ### Can foreign researchers at AIST also conduct long-term overseas research?
 
@@ -125,7 +127,7 @@ One of the most difficult aspects was that, without a confirmed visa, I could no
 
 **Health insurance:** After consulting my host institution and Yamada-san, another AIST researcher who was already conducting a long-term research visit in Germany, I enrolled in DR-WALTER's Provisit Science health insurance. They provided the necessary documents for my visa application, and I started paying the insurance premiums after arriving in Germany. I would also recommend checking AIST's overseas travel insurance scheme early in the process.
 
-**Banking:** Since I would no longer be registered as a resident in Japan during my overseas stay, I needed to clarify whether I could continue using my Japanese bank accounts. Fortunately, through AIST's arrangement with SMBC Trust Bank, I was able to open an account that also allows me to hold money in different currencies.
+**Banking:** Since I would no longer be registered as a resident in Japan during my overseas stay, I needed to clarify whether I could continue using my Japanese bank accounts. Fortunately, through AIST's agreement with SMBC Trust Bank, I was able to open an account that also allows me to hold money in different currencies.
 
 **Mobile phone:** Another useful suggestion from Yamada-san was the Rakuten Mobile Saikyo Plan, which allows me to continue using my Japanese phone number while abroad at a reasonable cost.
 
@@ -151,8 +153,6 @@ This is why having the support of your colleagues and starting the preparations 
 
 At the time of writing this post, I have been at TU Berlin for around two months. Therefore, the following are still early observations, rather than general conclusions about research in Germany or Europe.
 
-### Research group structure and student independence
-
 One of the first things I noticed was the structure of the research group.
 
 The group currently consists of around a dozen PhD researchers, several researchers holding doctoral degrees, and master's and undergraduate students involved in research activities. Former members of the group also occasionally visit and remain connected with the group.
@@ -165,8 +165,6 @@ This is somewhat different from my own experience as a PhD student in Türkiye, 
 
 Having new students continuously entering the group also creates a dynamic research environment, with new ideas, interests, and potential research collaborations.
 
-### Working at a university versus a national research institute
-
 I think many of the differences I have observed are not necessarily cultural differences between Japan and Germany. Rather, they are related to the different nature of universities and national research institutions.
 
 At AIST, we often collaborate with universities to involve graduate students and research assistants in our research activities. At a university, these researchers and students are already part of the research environment.
@@ -176,8 +174,6 @@ I also feel that certain research activities, such as trying new tools or initia
 On the other hand, working at a research institution like AIST has its own advantages. We can dedicate much of our time to research without regularly having to prepare lectures, organize examinations, or assess students' coursework.
 
 Both environments have their strengths, and I think experiencing them personally helps us better understand and appreciate these differences.
-
-### Communication and working style
 
 Interestingly, many aspects of the daily working environment are quite similar to those at AIST.
 
@@ -193,8 +189,6 @@ When I have meetings with colleagues in Japan, I usually attend them from home i
 
 Another difference is the physical office environment. Rather than a large shared office space like the one we have at AIST, researchers here generally share smaller office rooms with two to four people.
 
-### Research objectives and computational resources
-
 Although RSiM is primarily a remote sensing research group, its publication targets are not limited to remote sensing journals and conferences.
 
 Researchers also aim to publish at major computer vision and machine learning conferences, including CVPR, ICCV, ECCV, NeurIPS, ICLR, and ICML.
@@ -206,8 +200,6 @@ In terms of computational resources, my initial impression is quite positive. I 
 At AIST, we are also fortunate to have access to large-scale computational resources through ABCI, although waiting times can increase around major conference deadlines.
 
 Access to such resources is certainly an important advantage for researchers working on deep learning and foundation models.
-
-### International research networking
 
 During my first two months, I participated in an international workshop on Agentic AI for Earth Observation, organized by BIFOLD and the European Space Agency (ESA). I also had the opportunity to help with the demonstration sessions.
 
@@ -229,11 +221,11 @@ One of the first differences I noticed was how clean and convenient public space
 
 Another difference is that most supermarkets and shops are closed on Sundays. This means that I need to plan my weekend shopping a little more carefully.
 
-On the other hand, Berlin is a very international city. There are many Turkish and Vietnamese restaurants, among many other cuisines, which reflect the diversity of the city.
+On the other hand, Berlin is a very international city. There are many Turkish and Vietnamese restaurants, among many other cuisines, showing the diversity of the city.
 
-Interestingly, after living in Japan for so many years, I also find myself looking for Japanese food and products here. I have heard about the large Japanese community in Düsseldorf and hope to have an opportunity to visit during my stay in Germany.
+After living in Japan for so many years, I also find myself looking for Japanese food and products here. I have heard about the large Japanese community in Düsseldorf and hope to have an opportunity to visit during my stay in Germany.
 
-So far, many of my weekends have been spent settling into my apartment and completing various procedures. I have not yet had much time to explore Berlin, but I look forward to experiencing more of the city and other parts of Europe during the coming months.
+So far, many of my weekends have been spent settling into my apartment and completing various procedures. I have not yet had much time to explore Berlin, but I look forward to experiencing more of the city during the coming months.
 
 {% include figure.html path="assets/img/blog/from-aist-to-tu-berlin/photo_4.jpg" class="img-fluid rounded w-100" zoomable=true %}
 
@@ -241,15 +233,11 @@ So far, many of my weekends have been spent settling into my apartment and compl
 
 I have three main goals for my time here in Germany.
 
-### Expanding my international research network
-
 My first goal is to strengthen my connections with researchers in both Japan and the international research community.
 
 Even during these first two months, I have had the opportunity to meet many researchers within and outside my host institution. It is still too early to say how these connections will develop into joint research projects or publications, but I see many interesting possibilities.
 
 I would like to actively participate in conferences, workshops, and other research events, as well as contribute to organizing such activities whenever possible.
-
-### Building a connection between AIST and TU Berlin
 
 My second goal is to contribute to building a long-term collaborative relationship between AIST and TU Berlin/BIFOLD.
 
@@ -261,11 +249,7 @@ Through my conversations with researchers here, I have noticed a genuine interes
 
 Of course, there are practical challenges. Researcher salaries relative to European salaries, particularly considering exchange rates, and the geographical distance between Japan and Europe are two issues that have come up in conversations.
 
-Nevertheless, I believe that even shorter research visits, internships, and joint research projects can create valuable opportunities for both sides.
-
-I hope to contribute to making these exchanges possible and establishing collaborations that can continue beyond my own research stay.
-
-### Conducting meaningful and high-quality research
+Nevertheless, I believe that even shorter research visits, internships, and joint research projects can create valuable opportunities for both sides. I hope to contribute to making these exchanges possible and establishing collaborations that can continue beyond my own research stay.
 
 My third goal, and naturally an important reason for coming here, is to conduct high-quality research.
 
@@ -275,7 +259,7 @@ Beyond expanding my technical knowledge, I also want to broaden my research pers
 
 In terms of research outputs, I aim to publish meaningful work in leading remote sensing journals and conferences, as well as major computer vision and machine learning conferences where appropriate.
 
-Ultimately, I hope that some of the research ideas and collaborations developed during this period will continue well beyond these 18 months.
+I also hope that ultimately some of the research ideas and collaborations developed during this period will continue well beyond these 18 months.
 
 ## 7. Closing remarks {#closing}
 
@@ -289,9 +273,9 @@ It is still too early to evaluate the outcome of this research visit. Perhaps I 
 
 For now, I hope that sharing the process and my early experiences will encourage other researchers who are considering similar opportunities.
 
-Finally, I would like to thank my current and former team leaders, Kouyama-san (Dr. Toru Kouyama) and Nakamura-san (Dr. Ryosuke Nakamura), and my unit directors, Murakawa-san (Dr. Masahiro Murakawa) and Kishimoto-san (Dr. Hiro Kishimoto), for supporting my decision to conduct research abroad.
+Finally, I would like to thank my current and former team leaders, Dr. Toru Kouyama and Dr. Ryosuke Nakamura, and my unit directors, Dr. Masahiro Murakawa and Dr. Hiro Kishimoto, for supporting my decision to conduct research abroad.
 
-I am particularly grateful to Kataoka-san, not only for his support in securing research funding but also for sharing his own experience of overseas research. His journey has been a valuable example for me to follow. I would also like to thank Yamada-san (Dr. Ryousuke Yamada) for sharing his practical experience of preparing for and conducting a long-term research visit in Germany, and my colleague and close collaborator Nevrez (Dr. Nevrez Imamoglu) for his continuous support, research guidance, and collaboration over the years.
+I am particularly grateful to Dr. Hirokatsu Kataoka, not only for his support in securing research funding but also for sharing his own experience of overseas research. His journey has been a valuable example for me to follow. I would also like to thank Dr. Ryousuke Yamada for sharing his practical experience of preparing for and conducting a long-term research visit in Germany, and my colleague and close collaborator Dr. Nevrez Imamoglu for his continuous support, research guidance, and collaboration over all these years.
 
 I am also very grateful to our administrative colleagues, including Miyazaki-san, Nagasaki-san, Ishiwata-san, and Kumiko-san, who helped me throughout the preparation process.
 
