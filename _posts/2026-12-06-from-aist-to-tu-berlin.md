@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "A journey from AIST to TU Berlin as a visiting researcher"
-date: 2026-12-06 00:00:00 +0900
+title: "From AIST to TU Berlin as a visiting researcher"
+date: 2026-12-04 00:00:00 +0900
 author: Ali Caglayan
 description: "Preparing for an 18-month research stay in Germany, my first impressions of TU Berlin, and my goals for international research collaboration."
 permalink: /blog/2026/from-aist-to-tu-berlin/
@@ -16,7 +16,7 @@ comments: false
 
 In October 2026, I arrived in Berlin, Germany, to begin an 18-month research stay at Technische Universität Berlin (TU Berlin). Although my research visit has only recently started, the journey leading up to it began actually several years ago.
 
-I am writing this blog post at the invitation of Kataoka-san (<a href="https://hirokatsukataoka.net/" target="_blank" rel="noopener noreferrer">Dr. Hirokatsu Kataoka</a>), who has also shared his experience of conducting overseas research at the Visual Geometry Group (VGG) of the University of Oxford <a href="https://note.com/cvpaperchallenge/n/n43bcf3dd84ee" target="_blank" rel="noopener noreferrer">here</a>.
+I'm writing this blog post at the invitation of Kataoka-san (<a href="https://hirokatsukataoka.net/" target="_blank" rel="noopener noreferrer">Dr. Hirokatsu Kataoka</a>), who has also shared his experience of conducting overseas research at the Visual Geometry Group (VGG) of the University of Oxford <a href="https://note.com/cvpaperchallenge/n/n43bcf3dd84ee" target="_blank" rel="noopener noreferrer">here</a>.
 
 Through this post, I would like to share how I decided to pursue a long-term research visit, the steps I followed, the challenges I encountered along the way, and my first impressions of the research environment here in Germany.
 
@@ -34,13 +34,13 @@ I hope that sharing these experiences will be useful to researchers working at A
 
 ## 1. A little about myself and my host institution {#background}
 
-My name is Ali Caglayan, and I am a senior researcher at the Geoinformation Service Research Group of the Intelligent Platforms Research Institute at the National Institute of Advanced Industrial Science and Technology (AIST), Japan.
+My name is Ali Caglayan, and I'm a senior researcher at the Geoinformation Service Research Group of the Intelligent Platforms Research Institute at the National Institute of Advanced Industrial Science and Technology (AIST), Japan.
 
 I received both my bachelor's and PhD degrees in Ankara, Türkiye. Before pursuing an academic career, I worked at a software company for about a year. During my PhD studies at Hacettepe University, I also co-founded a startup with a colleague, where we developed a business process management system for lawyers in Türkiye.
 
 In 2019, I decided to move to Japan and joined AIST in September of that year. My research interests have mainly focused on computer vision and deep learning, including 3D understanding and, more recently, foundation models for remote sensing.
 
-After seven years of working and living in Japan, I am now experiencing another international research environment, this time as a visiting researcher from a Japanese institution.
+After seven years of working and living in Japan, I'm now experiencing another international research environment, this time as a visiting researcher from a Japanese institution.
 
 My host is Prof. Begüm Demir, who leads the Remote Sensing Image Analysis (RSiM) group at TU Berlin and the Big Data Analytics for Earth Observation (BigEarth) group at the Berlin Institute for the Foundations of Learning and Data (BIFOLD).
 
@@ -84,7 +84,7 @@ My own experience shows that it is possible for a foreign researcher working at 
 
 Of course, having a clear research motivation, securing funding, and receiving support from your team and research unit are essential.
 
-In my case, I am also a permanent resident of Japan and a tenured researcher at AIST. I am not sure whether these are necessary conditions, but they certainly helped simplify some aspects of the process.
+In my case, I'm also a permanent resident of Japan and a tenured researcher at AIST. I'm not sure whether these are necessary conditions, but they certainly helped simplify some aspects of the process.
 
 For more experienced researchers, finding an opportunity to conduct long-term overseas research can be challenging. By this stage of our careers, many of us have already established a routine in both our professional and private lives. Moving to another country for an extended period is therefore not always an easy decision.
 
@@ -185,7 +185,7 @@ Hybrid working is also common. Many researchers spend two or three days at the o
 
 Personally, I prefer going to the office whenever possible. Since I live within walking distance, this is quite convenient for me.
 
-When I have meetings with colleagues in Japan, I usually attend them from home in the morning and go to the office afterward. I am gradually developing a working routine that allows me to maintain my research activities in both Japan and Germany.
+When I have meetings with colleagues in Japan, I usually attend them from home in the morning and go to the office afterward. I'm gradually developing a working routine that allows me to maintain my research activities in both Japan and Germany.
 
 Another difference is the physical office environment. Rather than a large shared office space like the one we have at AIST, researchers here generally share smaller office rooms with two to four people.
 
@@ -267,7 +267,7 @@ Looking back, it took several years from the time I first expressed my interest 
 
 There were periods of uncertainty, changes in plans, and moments when I questioned whether I would be able to make it happen.
 
-However, I am now here, working in a new research environment, meeting researchers from different backgrounds, and exploring new research opportunities.
+However, I'm now here, working in a new research environment, meeting researchers from different backgrounds, and exploring new research opportunities.
 
 It is still too early to evaluate the outcome of this research visit. Perhaps I will be able to write another blog post toward the end of my stay, reflecting on what I have achieved, what I have learned, and what I could have done differently.
 
@@ -275,9 +275,9 @@ For now, I hope that sharing the process and my early experiences will encourage
 
 Finally, I would like to thank my current and former team leaders, Dr. Toru Kouyama and Dr. Ryosuke Nakamura, and my unit directors, Dr. Masahiro Murakawa and Dr. Hiro Kishimoto, for supporting my decision to conduct research abroad.
 
-I am particularly grateful to Dr. Hirokatsu Kataoka, not only for his support in securing research funding but also for sharing his own experience of overseas research. His journey has been a valuable example for me to follow. I would also like to thank Dr. Ryousuke Yamada for sharing his practical experience of preparing for and conducting a long-term research visit in Germany, and my colleague and close collaborator Dr. Nevrez Imamoglu for his continuous support, research guidance, and collaboration over all these years.
+I'm particularly grateful to Dr. Hirokatsu Kataoka, not only for his support in securing research funding but also for sharing his own experience of overseas research. His journey has been a valuable example for me to follow. I would also like to thank Dr. Ryousuke Yamada for sharing his practical experience of preparing for and conducting a long-term research visit in Germany, and my colleague and close collaborator Dr. Nevrez Imamoglu for his continuous support, research guidance, and collaboration over all these years.
 
-I am also very grateful to our administrative colleagues, including Miyazaki-san, Nagasaki-san, Ishiwata-san, and Kumiko-san, who helped me throughout the preparation process.
+I'm also very grateful to our administrative colleagues, including Miyazaki-san, Nagasaki-san, Ishiwata-san, and Kumiko-san, who helped me throughout the preparation process.
 
 Finally, I would like to thank Prof. Demir and the members of my host research group for welcoming me into their research environment.
 
