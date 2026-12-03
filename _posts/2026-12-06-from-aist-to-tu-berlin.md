@@ -175,7 +175,7 @@ On the other hand, working at a research institution like AIST has its own advan
 
 Both environments have their strengths, and I think experiencing them personally helps us better understand and appreciate these differences.
 
-Interestingly, many aspects of the daily working environment are quite similar to those at AIST.
+Also, many aspects of the daily working environment are quite similar to those at AIST.
 
 Slack is the main communication tool. There are channels for general announcements, research discussions, sharing interesting papers and resources, and informal communication.
 
