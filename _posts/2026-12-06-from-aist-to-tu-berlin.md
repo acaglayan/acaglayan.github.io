@@ -14,7 +14,7 @@ comments: false
 
 ## Introduction {#introduction}
 
-In October 2026, I arrived in Berlin, Germany, to begin an 18-month research stay at Technische Universität Berlin (TU Berlin). My research stay is supported in part by the Japan Science and Technology Agency (JST) through its ASPIRE program. Although my research visit has only recently started, the journey leading up to it began actually several years ago.
+In October 2026, I arrived in Berlin, Germany, to begin an 18-month research stay at Technische Universität Berlin (TU Berlin). My research stay is supported in part by the Japan Science and Technology Agency (JST) through its <a href="https://www.jst.go.jp/aspire/en/" target="_blank" rel="noopener noreferrer">ASPIRE program</a>. Although my research visit has only recently started, the journey leading up to it began actually several years ago.
 
 I'm writing this blog post at the invitation of Kataoka-san (<a href="https://hirokatsukataoka.net/" target="_blank" rel="noopener noreferrer">Dr. Hirokatsu Kataoka</a>), who has also shared his experience of conducting overseas research at the Visual Geometry Group (VGG) of the University of Oxford <a href="https://note.com/cvpaperchallenge/n/n43bcf3dd84ee" target="_blank" rel="noopener noreferrer">here</a>.
 
