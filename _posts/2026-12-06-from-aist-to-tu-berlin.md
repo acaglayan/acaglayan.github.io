@@ -14,7 +14,7 @@ comments: false
 
 ## Introduction {#introduction}
 
-In October 2026, I arrived in Berlin, Germany, to begin an 18-month research stay at Technische Universität Berlin (TU Berlin). Although my research visit has only recently started, the journey leading up to it began actually several years ago.
+In October 2026, I arrived in Berlin, Germany, to begin an 18-month research stay at Technische Universität Berlin (TU Berlin). My research stay is supported in part by the Japan Science and Technology Agency (JST) through its ASPIRE program. Although my research visit has only recently started, the journey leading up to it began actually several years ago.
 
 I'm writing this blog post at the invitation of Kataoka-san (<a href="https://hirokatsukataoka.net/" target="_blank" rel="noopener noreferrer">Dr. Hirokatsu Kataoka</a>), who has also shared his experience of conducting overseas research at the Visual Geometry Group (VGG) of the University of Oxford <a href="https://note.com/cvpaperchallenge/n/n43bcf3dd84ee" target="_blank" rel="noopener noreferrer">here</a>.
 
@@ -223,7 +223,7 @@ Another difference is that most supermarkets and shops are closed on Sundays. Th
 
 On the other hand, Berlin is a very international city. There are many Turkish and Vietnamese restaurants, among many other cuisines, showing the diversity of the city.
 
-After living in Japan for so many years, I also find myself looking for Japanese food and products here. I have heard about the large Japanese community in Düsseldorf and hope to have an opportunity to visit during my stay in Germany.
+I’ve lived in Japan for so many years that I naturally find myself looking for Japanese food and products here. I heard about the large Japanese community in Düsseldorf and hope to have an opportunity to visit during my stay in Germany.
 
 So far, many of my weekends have been spent settling into my apartment and completing various procedures. I have not yet had much time to explore Berlin, but I look forward to experiencing more of the city during the coming months.
 
