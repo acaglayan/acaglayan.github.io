@@ -125,9 +125,9 @@ One of the most difficult aspects was that, without a confirmed visa, I could no
 
 ### Some practical considerations
 
-**Health insurance:** After consulting my host institution and Yamada-san, another AIST researcher who was already conducting a long-term research visit in Germany, I enrolled in DR-WALTER's Provisit Science health insurance. They provided the necessary documents for my visa application, and I started paying the insurance premiums after arriving in Germany. I would also recommend checking AIST's overseas travel insurance scheme early in the process.
+**Health insurance:** After consulting my host institution and Yamada-san, another AIST researcher who was already conducting a long-term research visit in Germany, I enrolled in DR-WALTER's Provisit Science health insurance. They provided the necessary documents for my visa application, and I started paying the insurance premiums after arriving in Germany. I would also recommend checking AIST's overseas travel insurance early in the process. Depending on the embassy's requirement, AIST insurance alone might work.
 
-**Banking:** Since I would no longer be registered as a resident in Japan during my overseas stay, I needed to clarify whether I could continue using my Japanese bank accounts. Fortunately, through AIST's agreement with SMBC Trust Bank, I was able to open an account that also allows me to hold money in different currencies.
+**Banking:** Since I would no longer be registered as a resident in Japan during my overseas stay, I needed to clarify whether I could continue using my Japanese bank accounts. Fortunately, through AIST's agreement with SMBC Trust Bank, I could open an account that also allows me to hold money in different currencies.
 
 **Mobile phone:** Another useful suggestion from Yamada-san was the Rakuten Mobile Saikyo Plan, which allows me to continue using my Japanese phone number while abroad at a reasonable cost.
 
@@ -147,7 +147,7 @@ For several months, it was difficult to give my research the attention I wanted.
 
 I think this is also an important part of the experience to share. When we talk about overseas research, we often focus on the research opportunities and achievements after arrival. However, the preparation itself can be quite challenging, both mentally and practically.
 
-This is why having the support of your colleagues and starting the preparations early can make a significant difference.
+This is why having the support of your colleagues and starting the preparations early can make an important difference.
 
 ## 4. My first impressions of the research environment at TU Berlin {#research-environment}
 
@@ -155,7 +155,7 @@ At the time of writing this post, I have been at TU Berlin for around two months
 
 One of the first things I noticed was the structure of the research group.
 
-The group currently consists of around a dozen PhD researchers, several researchers holding doctoral degrees, and master's and undergraduate students involved in research activities. Former members of the group also occasionally visit and remain connected with the group.
+The group currently consists of around a dozen PhD researchers, several researchers holding PhD degrees, and master's and undergraduate students. Former members of the group also sometimes visit the group.
 
 What I found particularly interesting is the level of responsibility given to PhD students.
 
@@ -163,13 +163,13 @@ In addition to conducting their own research, they supervise master's students a
 
 This is somewhat different from my own experience as a PhD student in Türkiye, where we mainly assisted with laboratory courses and practical sessions, while the main responsibility for teaching belonged to the faculty members.
 
-Having new students continuously entering the group also creates a dynamic research environment, with new ideas, interests, and potential research collaborations.
+Having new students regularly joining the group also creates a dynamic research environment, with new ideas, interests, and potential research collaborations.
 
 I think many of the differences I have observed are not necessarily cultural differences between Japan and Germany. Rather, they are related to the different nature of universities and national research institutions.
 
 At AIST, we often collaborate with universities to involve graduate students and research assistants in our research activities. At a university, these researchers and students are already part of the research environment.
 
-I also feel that certain research activities, such as trying new tools or initiating collaborations, can be carried out with fewer administrative steps here than in my experience at AIST.
+I also feel that certain research activities, such as trying new tools or initiating collaborations, can be done with fewer administrative steps here than in my experience at AIST.
 
 On the other hand, working at a research institution like AIST has its own advantages. We can dedicate much of our time to research without regularly having to prepare lectures, organize examinations, or assess students' coursework.
 
@@ -183,21 +183,21 @@ Researchers regularly have individual meetings with Prof. Demir, as well as grou
 
 Hybrid working is also common. Many researchers spend two or three days at the office and work from home on the remaining days, depending on their schedules.
 
-Personally, I prefer going to the office whenever possible. Since I live within walking distance, this is quite convenient for me.
+I prefer going to the office whenever possible. Because I live within walking distance, and this is quite convenient for me.
 
-When I have meetings with colleagues in Japan, I usually attend them from home in the morning and go to the office afterward. I'm gradually developing a working routine that allows me to maintain my research activities in both Japan and Germany.
+When I have meetings in Japan, I usually attend them from home in the morning and go to the office afterwards. I'm gradually developing a working routine that allows me to maintain my research activities in both Japan and Germany.
 
-Another difference is the physical office environment. Rather than a large shared office space like the one we have at AIST, researchers here generally share smaller office rooms with two to four people.
+Another difference is the physical office environment. Instead of a large, shared office space like the one we have at AIST, researchers here generally share smaller office rooms with two to four people.
 
 Although RSiM is primarily a remote sensing research group, its publication targets are not limited to remote sensing journals and conferences.
 
 Researchers also aim to publish at major computer vision and machine learning conferences, including CVPR, ICCV, ECCV, NeurIPS, ICLR, and ICML.
 
-From what I have learned so far, PhD researchers are generally expected to produce at least three or four strong conference or journal papers during their doctoral studies.
+From what I have learned so far, PhD researchers are generally expected to produce at least three or four strong conference or journal papers during their PhD studies.
 
-In terms of computational resources, my initial impression is quite positive. I do not yet know the exact size of the computing infrastructure, but during one research meeting, I heard that a researcher had been able to use around 40 GPUs for several days.
+In terms of computational resources, my initial impression is quite positive. I don't know yet the exact size of the computing infrastructure, but during one research meeting, I heard that a researcher had been able to use around 40 GPUs for several days.
 
-At AIST, we are also fortunate to have access to large-scale computational resources through ABCI, although waiting times can increase around major conference deadlines.
+At AIST, we are also fortunate to have access to large-scale computational resources through ABCI, although waiting times can increase during major conference deadlines.
 
 Access to such resources is certainly an important advantage for researchers working on deep learning and foundation models.
 
@@ -209,7 +209,7 @@ One advantage of being based in Europe is the geographical proximity of many cou
 
 Japan, due to its geographical location, does not have quite the same advantage.
 
-This is one reason why I believe international academic exchange programs, including research visits, postdoctoral opportunities, and internships, are particularly valuable for research institutions in Japan.
+This is one reason why I believe international academic exchange programs, including research visits, postdoc opportunities, and internships, are particularly valuable for research institutions in Japan.
 
 They provide opportunities not only to conduct research in a different environment but also to become more closely connected to the international research community.
 
@@ -217,13 +217,13 @@ They provide opportunities not only to conduct research in a different environme
 
 Having lived in Japan for seven years, I naturally find myself comparing some aspects of daily life in Berlin with those in Tokyo.
 
-One of the first differences I noticed was how clean and convenient public spaces in Japan are. There is noticeably more litter on the streets here, and public toilets, particularly at train stations, are much less common.
+One of the first differences I noticed was how clean and convenient public spaces in Japan are. There is a lot more litter on the streets here, and public toilets, particularly at train stations, are much less common.
 
 Another difference is that most supermarkets and shops are closed on Sundays. This means that I need to plan my weekend shopping a little more carefully.
 
 On the other hand, Berlin is a very international city. There are many Turkish and Vietnamese restaurants, among many other cuisines, showing the diversity of the city.
 
-I’ve lived in Japan for so many years that I naturally find myself looking for Japanese food and products here. I heard about the large Japanese community in Düsseldorf and hope to have an opportunity to visit during my stay in Germany.
+I also often look for Japanese food and products here. There are sone restaurants and cafes, but not many. I heard about the large Japanese community in Düsseldorf and I hope I can have an opportunity to visit during my stay in Germany.
 
 So far, many of my weekends have been spent settling into my apartment and completing various procedures. I have not yet had much time to explore Berlin, but I look forward to experiencing more of the city during the coming months.
 
@@ -235,7 +235,7 @@ I have three main goals for my time here in Germany.
 
 My first goal is to strengthen my connections with researchers in both Japan and the international research community.
 
-Even during these first two months, I have had the opportunity to meet many researchers within and outside my host institution. It is still too early to say how these connections will develop into joint research projects or publications, but I see many interesting possibilities.
+Even during these first two months, I have had the opportunity to meet many researchers within and outside my host institution. It is still too early to say how the connections will develop into joint research projects or publications, but I see many interesting possibilities.
 
 I would like to actively participate in conferences, workshops, and other research events, as well as contribute to organizing such activities whenever possible.
 
@@ -245,13 +245,11 @@ I would particularly like this collaboration to work in both directions.
 
 While researchers from Japan can benefit from spending time in Europe, I believe that European researchers can also benefit from conducting research in Japan.
 
-Through my conversations with researchers here, I have noticed a genuine interest in Japan. Some researchers have expressed interest in experiencing both research and daily life there, even for a limited period.
+Through my conversations with researchers here, I have noticed a genuine interest in Japan. Some researchers have told me their interest in experiencing both research and daily life there, even for a limited period.
 
-Of course, there are practical challenges. Researcher salaries relative to European salaries, particularly considering exchange rates, and the geographical distance between Japan and Europe are two issues that have come up in conversations.
+I believe that even shorter research visits, internships, and joint research projects can create valuable opportunities for both sides. I hope to contribute to making these exchanges possible and establishing collaborations that can continue beyond my own research stay.
 
-Nevertheless, I believe that even shorter research visits, internships, and joint research projects can create valuable opportunities for both sides. I hope to contribute to making these exchanges possible and establishing collaborations that can continue beyond my own research stay.
-
-My third goal, and naturally an important reason for coming here, is to conduct high-quality research.
+My third goal, and naturally an important reason for coming here, is to conduct high-quality collaborative research.
 
 I would like to further develop my research on remote sensing foundation models, particularly by exploring multimodal learning, 3D geospatial understanding, and the integration of different types of Earth observation data.
 
@@ -259,7 +257,7 @@ Beyond expanding my technical knowledge, I also want to broaden my research pers
 
 In terms of research outputs, I aim to publish meaningful work in leading remote sensing journals and conferences, as well as major computer vision and machine learning conferences where appropriate.
 
-I also hope that ultimately some of the research ideas and collaborations developed during this period will continue well beyond these 18 months.
+I also hope that ultimately some of the research ideas and collaborations developed during this period will continue beyond these 18 months.
 
 ## 7. Closing remarks {#closing}
 
