@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "From AIST to TU Berlin as a visiting researcher"
-date: 2026-12-06 08:00:00 +0900
+date: 2026-12-06 09:00:00 +0900
 author: Ali Caglayan
 description: "Preparing for an 18-month research stay in Germany, my first impressions of TU Berlin, and my goals for international research collaboration."
 permalink: /blog/2026/from-aist-to-tu-berlin/
@@ -261,7 +261,7 @@ I also hope that ultimately some of the research ideas and collaborations develo
 
 ## 7. Closing remarks {#closing}
 
-Looking back, it took several years from the time I first expressed my interest in conducting overseas research until I finally arrived in Germany.
+Looking back, it took several years from the first time I expressed my interest in overseas research until I finally arrived in Germany.
 
 There were periods of uncertainty, changes in plans, and moments when I questioned whether I would be able to make it happen.
 
