@@ -44,9 +44,9 @@ After seven years of working and living in Japan, I'm now experiencing another i
 
 My host is Prof. Begüm Demir, who leads the Remote Sensing Image Analysis (RSiM) group at TU Berlin and the Big Data Analytics for Earth Observation (BigEarth) group at the Berlin Institute for the Foundations of Learning and Data (BIFOLD).
 
-BIFOLD was established in 2019 through the merger of two German national AI competence centers and is based at TU Berlin. It brings together researchers working on machine learning, data science, and their applications across different scientific fields. Within this environment, RSiM focuses on developing advanced machine learning methods for remote sensing and Earth observation.
+BIFOLD was established in 2019 through the merger of two German national AI competence centers and is based at TU Berlin. It brings together researchers working on machine learning, data science, and their applications across different scientific fields. RSiM in this environment focuses on developing advanced machine learning methods for remote sensing and Earth observation.
 
-I first became familiar with Prof. Demir and the RSiM group through their BigEarthNet dataset. When we started working on foundation models for SAR data, we came across BigEarthNet, which was already one of the largest and most widely used benchmark datasets in remote sensing. We then published one journal paper and one conference paper based on this dataset. Through this work, I became more familiar with the group's research, which eventually led me to contact Prof. Demir about a possible research visit.
+I first heard about Prof. Demir and the RSiM group through their BigEarthNet dataset. When we started working on foundation models for SAR data, we came across BigEarthNet, which was one of the largest and most popular benchmark datasets in remote sensing. We then published one journal paper and one conference paper based on this dataset. Through this work, I became more familiar with the group's research and eventually contacted Prof. Demir about a possible research visit.
 
 {% include figure.html path="assets/img/blog/from-aist-to-tu-berlin/photo_2.jpg" class="img-fluid rounded w-100" zoomable=true %}
 
@@ -54,13 +54,13 @@ I first became familiar with Prof. Demir and the RSiM group through their BigEar
 
 The idea of conducting overseas research first became a serious consideration for me in 2022, when my tenure review process started at AIST.
 
-During my interviews, I expressed my interest in spending some time at an overseas research institution. Our unit director at the time, Kishimoto-san, was supportive of this idea and explained that such an opportunity would be possible within AIST.
+During my interviews, I expressed my interest in spending some time at an overseas research institution. Our unit director at the time, Kishimoto-san, was supportive of this idea and explained how this could be possible at AIST.
 
-However, due to changes within our team and research unit over the following two years, I was unable to actively pursue this opportunity.
+However, due to changes in our team and research unit over the following two years, I was not able to pursue this opportunity.
 
 In early 2025, I started contacting several remote sensing research groups in Europe. I received a positive response from a professor at University College London (UCL), with a possible research visit starting in October 2025.
 
-Unfortunately, due to internal circumstances and the time needed to clarify the necessary procedures, it became clear that the visit would not be possible that year. However, my team leader and unit director supported the idea of pursuing it in the 2026 fiscal year.
+Unfortunately, due to some internal circumstances and uncertainty about the procedures, the visit was not possible that year. However, my team leader and unit director assured me that I could plan for the 2026 fiscal year instead.
 
 At that point, two major questions remained: how to secure funding and how to officially initiate the process within AIST.
 
@@ -68,11 +68,11 @@ At that point, two major questions remained: how to secure funding and how to of
 
 I started exploring different funding opportunities while consulting my current team leader, Kouyama-san, and my former team leader, Nakamura-san.
 
-One funding opportunity I considered was the JSPS Overseas Research Fellowship. This is an attractive option for early-career researchers who wish to conduct research abroad for up to two years. But, I was no longer eligible because of the number of years that had passed since obtaining my PhD.
+One funding opportunity I considered was the JSPS Overseas Research Fellowship. This is a great option for early-career researchers conducting research abroad for up to two years. But, I was no longer eligible because of the number of years that had passed since obtaining my PhD.
 
-Around that time, Kouyama-san informed me about an international research project proposal that Kataoka-san was preparing for the JST ASPIRE program.
+Around that time, Kouyama-san told me about an international research project proposal that Kataoka-san was preparing for the JST ASPIRE program and asked if I would be interested in joining.
 
-I already knew Kataoka-san through our foundation model research activities at AIST. He kindly included me in the project proposal, which was subsequently accepted. This became an important step toward making my research visit possible.
+I already knew Kataoka-san through our foundation model research activities at AIST. He kindly included me in the project proposal, which was subsequently accepted. This was an important step in making my research visit possible.
 
 My research stay is now mainly supported through the Gamma project (internal) and JST ASPIRE, both led by Kataoka-san. I also have a KAKENHI Grant-in-Aid for Scientific Research (C), which supports my research on 3D understanding.
 
@@ -88,7 +88,7 @@ In my case, I'm also a permanent resident of Japan and a tenured researcher at A
 
 For more experienced researchers, finding an opportunity to conduct long-term overseas research can be challenging. By this stage of our careers, many of us have already established a routine in both our professional and private lives. Moving to another country for an extended period is therefore not always an easy decision.
 
-Nevertheless, I believe that international research experience can be valuable at any stage of a research career, not only during doctoral studies or the postdoctoral period.
+Nevertheless, I believe that international research experience can be valuable at any stage of a research career, not only during PhD studies or the postdoc period.
 
 ## 3. Preparing for a long-term research visit {#preparation}
 
