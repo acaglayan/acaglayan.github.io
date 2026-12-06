@@ -113,15 +113,15 @@ Although these steps may look relatively straightforward, each of them involves 
 
 For my research stay in Germany, I applied for a research visa under Section 18d of the German Residence Act.
 
-Among the documents I needed were the invitation letter and Hosting Agreement from TU Berlin, an official employment and research secondment letter from AIST, my academic qualifications, proof of residence in Japan, and proof of health insurance.
+The documents I needed were the invitation letter and Hosting Agreement from TU Berlin, an official employment and research secondment letter from AIST, my academic qualifications, proof of residence in Japan, and proof of health insurance.
 
 The German Embassy requested further clarification regarding my research secondment, particularly the official purpose of my visit, the financial support provided by AIST, and my expected salary during the research stay.
 
 There were long waiting periods, requests for document revisions, and considerable uncertainty about when I would be able to leave Japan.
 
-My original research visit was scheduled to begin on July 24, 2026. However, I could only secure a visa appointment for August 19. Eventually, after receiving my visa, I was able to confirm a new starting date of October 1, 2026.
+My original research visit was scheduled to begin on July 24, 2026. However, I could only secure a visa appointment for August 19. Eventually, after receiving my visa, I could confirm a new starting date of October 1, 2026.
 
-One of the most difficult aspects was that, without a confirmed visa, I could not properly plan many other things, such as arranging accommodation, purchasing flight tickets, or terminating my housing contract in Japan.
+One of the most difficult aspects was that, without a confirmed visa, I could not properly plan many other things, such as arranging accommodation, buying flight tickets, or terminating my housing contract in Japan.
 
 ### Some practical considerations
 
