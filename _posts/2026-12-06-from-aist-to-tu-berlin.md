@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "From AIST to TU Berlin as a visiting researcher"
-date: 2026-12-06 09:00:00 +0900
+date: 2026-12-06 08:00:00 +0900
 author: Ali Caglayan
 description: "Preparing for an 18-month research stay in Germany, my first impressions of TU Berlin, and my goals for international research collaboration."
 permalink: /blog/2026/from-aist-to-tu-berlin/
