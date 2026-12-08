@@ -26,17 +26,19 @@ _styles: |
     margin-bottom: 1rem;
   }
   .aist-interview .interview-panel {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
-    align-items: center;
-    gap: 1.4rem;
+    display: flow-root;
     padding: 1.25rem;
     margin: 1.6rem 0 1.8rem;
     background: rgba(170, 140, 95, 0.075);
     border-radius: 5px;
   }
-  .aist-interview .interview-hobbies {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  .aist-interview .interview-panel > div:first-child {
+    float: left;
+    width: 32%;
+    margin: 0 1.4rem 0.8rem 0;
+  }
+  .aist-interview .interview-hobbies > div:first-child {
+    width: 45%;
   }
   .aist-interview img {
     display: block;
@@ -48,9 +50,12 @@ _styles: |
   }
   @media (max-width: 640px) {
     .aist-interview .interview-panel {
-      grid-template-columns: minmax(0, 1fr);
-      gap: 1rem;
       padding: 1rem;
+    }
+    .aist-interview .interview-panel > div:first-child {
+      float: none;
+      width: 100%;
+      margin: 0 0 1rem;
     }
     .aist-interview .interview-portrait {
       max-width: 300px;
