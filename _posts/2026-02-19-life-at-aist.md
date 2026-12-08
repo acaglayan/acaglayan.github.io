@@ -1,11 +1,11 @@
 ---
 layout: post
-title: "Life at AIST & Japan from the Eyes of a Foreign Researcher"
+title: "Interview: Life at AIST & Japan from the Eyes of a Foreign Researcher"
 date: 2026-02-19 00:00:00 +0900
 author: "Dr. Nevrez Imamoglu, AIST Branding and Public Relations (B & PR)"
 description: "An interview about working at AIST, living in Japan as a foreign researcher, and mountaineering."
 permalink: /blog/2026/life-at-aist/
-tags: [AIST, Japan, mountaineering]
+tags: [AIST, Japan, interview, mountaineering]
 categories: [research-life]
 comments: false
 _styles: |
