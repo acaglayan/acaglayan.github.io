@@ -271,7 +271,7 @@ It is still too early to evaluate the outcome of this research visit. Perhaps I 
 
 For now, I hope that sharing the process and my early experiences will encourage other researchers who are considering similar opportunities.
 
-Finally, I would like to thank my current and former team leaders, Dr. Toru Kouyama and Dr. Ryosuke Nakamura, and my unit directors, Dr. Masahiro Murakawa and Dr. Hiro Kishimoto, for supporting my decision to conduct research abroad.
+Finally, I would like to thank my current and former team leaders, Dr. Toru Kouyama and Dr. Ryosuke Nakamura, and my unit directors, Dr. Masahiro Murakawa and Dr. Mitsuhiro Kishimoto, for supporting my decision to conduct research abroad.
 
 I'm particularly grateful to Dr. Hirokatsu Kataoka, not only for his support in securing research funding but also for sharing his own experience of overseas research. His journey has been a valuable example for me to follow. I would also like to thank Dr. Ryousuke Yamada for sharing his practical experience of preparing for and conducting a long-term research visit in Germany, and my colleague and close collaborator Dr. Nevrez Imamoglu for his continuous support, research guidance, and collaboration over all these years.
 
